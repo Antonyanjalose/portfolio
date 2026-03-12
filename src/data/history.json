@@ -1,0 +1,46 @@
+[
+  {
+    "role": "Backend Developer",
+    "organisation": "Cosy Tours",
+    "startDate": "Aug, 2024",
+    "endDate": "Dec, 2024",
+    "experiences": [
+      "Developed a comprehensive booking web application for tour inquiries, designed to streamline the booking process for customers and provide an intuitive admin interface for managing  inquiries.",
+      "Reduced load times by 50%"
+    ],
+    "imageSrc": "/assets/history/google.png"
+  },
+  {
+    "role": "Backend Developer",
+    "organisation": "Cosy Tours",
+    "startDate": "Aug, 2024",
+    "endDate": "Dec, 2024",
+    "experiences": [
+      "Developed a comprehensive booking web application for tour inquiries, designed to streamline the booking process for customers and provide an intuitive admin interface for managing  inquiries.",
+      "Reduced load times by 50%"
+    ],
+    "imageSrc": "/assets/history/google.png"
+  },
+  {
+    "role": "Full-stack Developer-MERN",
+    "organisation": "Ahydra Tech",
+    "startDate": "Jun, 2023",
+    "endDate": "Jun, 2024",
+    "experiences": [
+      "Delivered full-stack solutions, managing both front-end and back-end development.",
+      "Utilized technologies like React.js, Node.js, MongoDB, and AWS for deployment."
+    ],
+    "imageSrc": "/assets/history/microsoft.png"
+  },
+  {
+    "role": "MERN Intern",
+    "organisation": "Softern Technologies",
+    "startDate": "Nov, 2022",
+    "endDate": "Jun, 2023",
+    "experiences": [
+      "Gained foundational knowledge in web development through hands-on learning.",
+      "Explored and experimented with new technologies and frameworks."
+    ],
+    "imageSrc": "/assets/history/softern.jfif"
+  }
+]
