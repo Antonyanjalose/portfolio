@@ -11,6 +11,7 @@ export const ProjectCard = ({
         src={imageSrc}
         alt={`Image of ${title}`}
         className={styles.image}
+        style={{maxHeight:"150px"}}
       />
       <h3 className={styles.title}>{title}</h3>
       <p className={styles.description}>{description}</p>

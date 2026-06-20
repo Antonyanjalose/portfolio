@@ -1,26 +1,27 @@
 [
   {
-    "title": "Project A",
-    "imageSrc": "/assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "title": "QuickShow",
+    "imageSrc": "/assets/projects/project1.png",
+    "description": "movie booking application with real-time seat selection and booking using Node.js and Express.js.",
+    "skills": ["React", "Express", "Node", "MongoDB"],
+    "demo": "https://quickshow-kappa-sable.vercel.app/",
+    "source": "https://github.com/Antonyanjalose/QuickShow"
   },
   {
-    "title": "Project B",
-    "imageSrc": "/assets/projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node", "Sass"],
+    "title": "QuoteSphere",
+    "imageSrc": "/assets/projects/project1.png",
+    "description": "Built a RESTful API service to fetch and deliver daily quotes using third-party API integration.",
+    "skills": ["Express", "Node", "MongoDB","JWT", "Nodemailer"],
     "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "source": "https://github.com/Antonyanjalose/quoteforday"
   },
   {
     "title": "Project C",
-    "imageSrc": "/assets/projects/project.png",
+    "imageSrc": "/assets/projects/project1.png",
     "description": "This is a project made to learn the latest languages by building an app.",
     "skills": ["React", "Express", "Node"],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   }
+ 
 ]

@@ -6,9 +6,11 @@ import { Experience } from './components/Experience/Experience.jsx'
 import Skills from './components/Skills/Skills.jsx'
 import { Projects } from './components/Projects/Projects.jsx'
 import { Contact } from './components/Contact/Contact.jsx'
-function App() {
- 
+import ResumePage from './components/ResumePage.jsx'
 
+
+
+function App() {
   return (
     <div className={styles.App}>
      <Navbar />
@@ -17,6 +19,7 @@ function App() {
      <Skills />
      <Experience />
      <Projects />
+     <ResumePage />
      <Contact />
     </div>
   )
