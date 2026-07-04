@@ -16,12 +16,12 @@
     "source": "https://github.com/Antonyanjalose/quoteforday"
   },
   {
-    "title": "Project C",
+    "title": "Product Management API",
     "imageSrc": "/assets/projects/project1.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
+    "description": "This is a project made to implement a product management API using Node.js and Express.js.",
     "skills": ["React", "Express", "Node"],
     "demo": "https://www.example.com",
-    "source": "https://www.github.com"
+    "source": "https://github.com/Antonyanjalose/product-management"
   }
  
 ]

@@ -14,6 +14,19 @@ export const About = () => {
         />
 
         <ul className={styles.aboutItems}>
+
+           <li className={styles.aboutItem}>
+            <img src={"/assets/about/serverIcon.png"} alt="Backend icon" />
+            <div className={styles.aboutItemText}>
+              <h3>Backend Development</h3>
+              <p>
+                I develop scalable backend systems and RESTful APIs using
+                Node.js and Express. I work with databases like MongoDB and SQL
+                to build secure, efficient, and maintainable applications.
+              </p>
+            </div>
+          </li>
+          
           <li className={styles.aboutItem}>
             <img src={"/assets/about/cursorIcon.png"} alt="Frontend icon" />
             <div className={styles.aboutItemText}>
@@ -26,17 +39,7 @@ export const About = () => {
             </div>
           </li>
 
-          <li className={styles.aboutItem}>
-            <img src={"/assets/about/serverIcon.png"} alt="Backend icon" />
-            <div className={styles.aboutItemText}>
-              <h3>Backend Development</h3>
-              <p>
-                I develop scalable backend systems and RESTful APIs using
-                Node.js and Express. I work with databases like MongoDB and SQL
-                to build secure, efficient, and maintainable applications.
-              </p>
-            </div>
-          </li>
+         
 
           <li className={styles.aboutItem}>
             <img src={"/assets/about/serverIcon.png"} alt="DevOps icon" />

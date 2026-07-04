@@ -3,23 +3,12 @@
     "role": "Backend Developer",
     "organisation": "Gust Solutions",
     "startDate": "Feb, 2025",
-    "endDate": "Dec, 2025",
+    "endDate": "Oct, 2025",
     "experiences": [
       "Developed and maintained a scalable ERP system, improving business process automation and data management.",
       "Designed and implemented RESTful APIs using Node.js and Express.js for core backend functionalities."
     ]
 
-  },
-  {
-    "role": "Backend Developer",
-    "organisation": "Cosy Tours",
-    "startDate": "Aug, 2024",
-    "endDate": "Dec, 2024",
-    "experiences": [
-      "Developed a comprehensive booking web application for tour inquiries, designed to streamline the booking process for customers and provide an intuitive admin interface for managing  inquiries.",
-      "Reduced load times by 50%"
-    ],
-    "imageSrc": "/assets/history/google.png"
   },
   {
     "role": "Full-stack Developer-MERN",
